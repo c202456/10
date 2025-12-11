@@ -1,0 +1,5 @@
+{
+  "name": "eSIM 成本與售價計算器",
+  "description": "即時查詢各國 eSIM 成本價格，自動換算台幣成本，並根據公式計算建議售價 (30天 DayPass 預估表)。",
+  "requestFramePermissions": []
+}
